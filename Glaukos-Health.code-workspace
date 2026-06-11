@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "name": "ApiTesting",
+      "path": "../Projects/ApiTesting"
+    },
+    {
+      "name": "ProdHealth",
+      "path": "."
+    },
+    {
+      "name": "StageHealth",
+      "path": "../StageHealth"
+    }
+  ],
+  "settings": {}
+}

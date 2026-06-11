@@ -1,0 +1,6 @@
+# Open this workspace to see all three projects in order:
+#   1. ApiTesting
+#   2. ProdHealth
+#   3. StageHealth
+#
+# File → Open Workspace from File → select this file
